@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://bcyouthcouncil.org/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- CiviFrame -->
+  <url>
+    <loc>https://bcyouthcouncil.org/#civiframe</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Current Events & Projects / United by Youth -->
+  <url>
+    <loc>https://bcyouthcouncil.org/#our-work</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Get Involved -->
+  <url>
+    <loc>https://bcyouthcouncil.org/#get-involved</loc>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
+
